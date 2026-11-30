@@ -29,6 +29,7 @@
         .dialogue p { margin: .2rem 0 0; }
         .music-player { display: block; width: 100%; margin: .55rem 0 .8rem; }
         .music-player:focus-visible { outline: 3px solid #39766b; outline-offset: 3px; }
+        .music-download { margin-bottom: .8rem; }
         @media (max-width: 600px) {
             .cast-list { grid-template-columns: 1fr; }
             .reading-shell main { padding: 1rem; }
@@ -88,18 +89,20 @@
                     <h2>🎶 INTRO - Feliz Navidad</h2>
                     <p>Reproducir al empezar la obra:</p>
                     <audio class="music-player" controls preload="metadata" aria-label="Feliz Navidad - canción de introducción">
-                        <source src="musica/Feliz_Navidad.%20Intro%20y%20Fin.mpeg" type="audio/mpeg">
+                        <source src="musica/01_Feliz_Navidad_Intro_y_Final.mp3" type="audio/mpeg">
                         Tu navegador no puede reproducir este archivo de música.
                     </audio>
+                    <a class="action music-download" href="musica/01_Feliz_Navidad_Intro_y_Final.mp3" download aria-label="Descargar Feliz Navidad para la introducción y el final">📥 Descargar canción</a>
                 </section>
 
                 <section class="scene" id="escena1">
                     <h2>🏠 ESCENA 1 - Decoramos la casa</h2>
                     <p class="song">🎵 Villancico: <a href="https://www.youtube.com/watch?v=GWO6nUf67Zc" target="_blank" rel="noopener noreferrer">«Cascabel, cascabel, lindo cascabel»</a>.</p>
                     <audio class="music-player" controls preload="metadata" aria-label="Cascabel, cascabel, lindo cascabel">
-                        <source src="musica/Cascabel.mpeg" type="audio/mpeg">
+                        <source src="musica/02_Cascabel.mp3" type="audio/mpeg">
                         Tu navegador no puede reproducir este archivo de música.
                     </audio>
+                    <a class="action music-download" href="musica/02_Cascabel.mp3" download aria-label="Descargar Cascabel, cascabel, lindo cascabel">📥 Descargar canción</a>
                     <p class="direction">La niña y el niño llaman a la puerta de la casa de su abuela. ¡Toc, toc!</p>
                     <div class="dialogue"><span class="speaker">👧 NIÑA</span><p>Abuelitos, abuelitos…</p></div>
                     <div class="dialogue"><span class="speaker">👵 ABUELA</span><p>Pasa cariño pasa, que está abierto.</p></div>
@@ -113,9 +116,10 @@
                     <div class="dialogue"><span class="speaker">🎄 ÁRBOL</span><p>Hola chicos y chicas, ya estoy aquí, soy el árbol de Navidad, ¿me conocéis? ¿verdad? Estoy en todas vuestras casas. Los hay más grandes, más pequeños, con más luces, con menos luces y los hay rosas, blancos, con purpurina… pero siempre estoy, por eso soy lo más importante de la Navidad.</p></div>
                     <p class="song">🎵 Villancico <a href="https://www.youtube.com/watch?v=fFb0-OGYg6c" target="_blank" rel="noopener noreferrer">«¡Ay, Dios mío!»</a>. Sale la estrella bailando.</p>
                     <audio class="music-player" controls preload="metadata" aria-label="Ay, Dios mío">
-                        <source src="musica/Ay_Dios_mio.mpeg" type="audio/mpeg">
+                        <source src="musica/03_Ay_Dios_mio.mp3" type="audio/mpeg">
                         Tu navegador no puede reproducir este archivo de música.
                     </audio>
+                    <a class="action music-download" href="musica/03_Ay_Dios_mio.mp3" download aria-label="Descargar Ay, Dios mío">📥 Descargar canción</a>
                     <div class="dialogue"><span class="speaker">🎄 ÁRBOL</span><p>Pero bueno, ¿y esta loca quién es?</p></div>
                     <div class="dialogue"><span class="speaker">⭐ ESTRELLA</span><p>Shhh, perdona… yo soy lo más importante de la Navidad. Porque tú sin mí, ¿qué serías? Un simple árbol. Es a mí a quien ponen en la cima del árbol con gran ilusión, tan bonita y tan brillante como soy yo. Y junto a las bolas, luces y espumillón hacemos que luzcas mogollón. Por eso soy yo lo más importante.</p></div>
                     <div class="dialogue"><span class="speaker">🎄 ÁRBOL</span><p>De eso nada, lo más importante soy yo.</p></div>
@@ -133,15 +137,18 @@
                     <div class="dialogue"><span class="speaker">👴 ABUELO</span><p>Los regalos los hacen los elfos de la Navidad.</p></div>
                     <p class="song">🎵 Villancico: <a href="https://www.youtube.com/watch?v=q4bpPjTziCA" target="_blank" rel="noopener noreferrer">«Creo que mi padre es un elfo»</a>.</p>
                     <audio class="music-player" controls preload="metadata" aria-label="Creo que mi padre es un elfo">
-                        <source src="musica/Elfo.mpeg" type="audio/mpeg">
+                        <source src="musica/04_Elfo.mp3" type="audio/mpeg">
                         Tu navegador no puede reproducir este archivo de música.
                     </audio>
+                    <a class="action music-download" href="musica/04_Elfo.mp3" download aria-label="Descargar Creo que mi padre es un elfo">📥 Descargar canción</a>
                     <div class="dialogue"><span class="speaker">🧝 ELFO</span><p>Hola chicos, soy yo. El elfo de la Navidad. El que hace los regalos junto a otros elfos. Yo ayudo a Papá Noel y a los Reyes Magos para que todos los regalos estén en vuestras casas, pero… creo que se me ha perdido un regalo grande que era rojo y con un lazo verde. Necesito encontrarlo porque ese regalo irá a alguna de vuestras casas. Voy a seguir trabajando ¿vale? Espero que os traigan muchos regalos. Por eso yo soy lo más importante de la Navidad. Adiós.</p></div>
                     <p class="song">🎵 Villancico: <a href="https://www.youtube.com/watch?v=KbI99wEsaqI" target="_blank" rel="noopener noreferrer">«Ya vienen los Reyes Magos»</a>.</p>
-                    <video class="music-player" controls preload="metadata" aria-label="Ya vienen los Reyes Magos">
-                        <source src="musica/Ya_vienen_los_Reyes_Magos.mp4" type="video/mp4">
+                    <audio class="music-player" controls preload="metadata" aria-label="Ya vienen los Reyes Magos">
+                        <source src="musica/05_Ya_vienen_los_Reyes_Magos.mp4" type="audio/mp4">
                         Tu navegador no puede reproducir este archivo de música.
-                    </video>
+                    </audio>
+                    <a class="action music-download" href="musica/05_Ya_vienen_los_Reyes_Magos.mp4" download aria-label="Descargar Ya vienen los Reyes Magos en MP4">📥 Descargar canción</a>
+                    <p class="direction">La canción está completa y también se puede usar al final de la obra para bailar con los niños.</p>
                     <div class="dialogue"><span class="speaker">👑 REY BALTASAR</span><p>Hola, hola, pequeños. Soy el rey Baltasar y vengo desde Oriente junto a Melchor y Gaspar. Cada año recorremos un largo camino para llevar regalos a todos los niños. Por eso, nosotros, los Reyes Magos, somos lo más importante de la Navidad.</p></div>
                     <div class="dialogue"><span class="speaker">👦 NIÑO</span><p>¡Qué ilusión, Baltasar! ¡Ojalá lleguéis pronto a todas nuestras casas!</p></div>
                     <div class="dialogue"><span class="speaker">💚 GRINCH</span><p>¿Pero qué pasa aquí, qué es esto? Un árbol, una estrella, un regalo, un elfo…</p></div>
@@ -162,9 +169,10 @@
                     <div class="dialogue"><span class="speaker">👧 NIÑA · 👦 NIÑO</span><p>¡Sí, ya vamos!</p></div>
                     <p class="song">🎵 Villancico: <a href="https://www.youtube.com/watch?v=hymnI_DKOnk" target="_blank" rel="noopener noreferrer">«Turrón y mazapán. Pica pica»</a>.</p>
                     <audio class="music-player" controls preload="metadata" aria-label="Turrón y mazapán - Pica pica">
-                        <source src="musica/Turron_y_mazapan.mpeg" type="audio/mpeg">
+                        <source src="musica/06_Turron_y_mazapan.mp3" type="audio/mpeg">
                         Tu navegador no puede reproducir este archivo de música.
                     </audio>
+                    <a class="action music-download" href="musica/06_Turron_y_mazapan.mp3" download aria-label="Descargar Turrón y mazapán">📥 Descargar canción</a>
                     <div class="dialogue"><span class="speaker">🍰 MANTECADO</span><p>Tranquilos, tranquilos, ya estoy aquí. Soy lo más delicioso de la Navidad, soy el mantecado, con distintos sabores, con sabor a canela, a limón… Estoy en los mejores momentos de la Navidad en todas las familias. Siempre me abren las puertas en las mejores casas de todo el mundo. Por eso soy lo mejor de toda la Navidad.</p></div>
                     <div class="dialogue"><span class="speaker">👦 NIÑO</span><p>¡Qué rico abuela! Lo pondré aquí.</p></div>
                     <div class="dialogue"><span class="speaker">👵 ABUELA</span><p>Ahora vamos a hacer algo muy divertido.</p></div>
@@ -173,9 +181,10 @@
                     <div class="dialogue"><span class="speaker">👦 NIÑO</span><p>¡Ohhh, qué bien!</p></div>
                     <p class="song">🎵 <a href="https://www.youtube.com/watch?v=PMZV4KNxaAI" target="_blank" rel="noopener noreferrer">Villancico del muñeco de nieve</a>.</p>
                     <audio class="music-player" controls preload="metadata" aria-label="Villancico del muñeco de nieve">
-                        <source src="musica/Muñeco_Nieve.mpeg" type="audio/mpeg">
+                        <source src="musica/07_Muneco_de_nieve.mp3" type="audio/mpeg">
                         Tu navegador no puede reproducir este archivo de música.
                     </audio>
+                    <a class="action music-download" href="musica/07_Muneco_de_nieve.mp3" download aria-label="Descargar el villancico del muñeco de nieve">📥 Descargar canción</a>
                     <div class="dialogue"><span class="speaker">⛄ MUÑECO DE NIEVE</span><p>Hola, queridos niños, soy yo, el muñeco de nieve, y me encantan los abrazos calentitos. Sé que aquí ahora no nieva, pero no es un impedimento para que me hagáis, ¿no creéis? Podéis hacerme con vasos, botellas, todo con material reciclado. Además, podéis ponerme junto a la chimenea que no me voy a derretir. Soy yo lo más importante de la Navidad porque reúno a toda la familia para fabricarme.</p></div>
                     <div class="dialogue"><span class="speaker">👧 NIÑA</span><p>¡Qué guay, qué bonito es! Lo pondré aquí junto a la chimenea porque no va a pasarle nada y además de pasar un rato súper divertido mientras lo fabricamos, reciclamos y cuidamos el medio ambiente.</p></div>
                     <div class="dialogue"><span class="speaker">👴 ABUELO</span><p>¡Qué bien os estáis portando hoy! Os voy a dar un premio.</p></div>
@@ -201,20 +210,22 @@
                     <div class="dialogue"><span class="speaker">👵 ABUELA</span><p>Venid aquí, cariño, que os queremos explicar qué significa la palabra Navidad.</p></div>
                     <p class="direction">Entra la Virgen María y acuna al niño: <a href="https://www.youtube.com/results?search_query=Volver%C3%A1s+junto+a+m%C3%AD+cuando+llegue+diciembre" target="_blank" rel="noopener noreferrer">«Volverás junto a mí cuando llegue diciembre»</a>.</p>
                     <audio class="music-player" controls preload="metadata" aria-label="Entrada de la Virgen María">
-                        <source src="musica/EntradaMaria.mpeg" type="audio/mpeg">
+                        <source src="musica/08_Entrada_Maria.mp3" type="audio/mpeg">
                         Tu navegador no puede reproducir este archivo de música.
                     </audio>
+                    <a class="action music-download" href="musica/08_Entrada_Maria.mp3" download aria-label="Descargar la canción de entrada de la Virgen María">📥 Descargar canción</a>
                     <div class="dialogue"><span class="speaker">🕊️ VIRGEN MARÍA</span><p>Hola chicos, soy María, madre de Jesús. Nosotros somos lo más importante de la Navidad ya que Navidad significa nacimiento, y el 24 de diciembre se celebra el nacimiento de mi hijo Jesús.</p></div>
                     <div class="dialogue"><span class="speaker">🧔 SAN JOSÉ</span><p>Y yo soy San José y mi hijo Jesús vino para traernos un mensaje de amor, paz y unión. Así que recordad chicos que lo más importante no son los regalos, las luces o el árbol. Lo más importante de la Navidad es estar unidos con nuestros seres queridos. Así que disfrutad de la Navidad y felices fiestas.</p></div>
                     <div class="dialogue"><span class="speaker">👧 NIÑA</span><p>Es verdad, abuela. Muchas gracias por dejarme disfrutar de la Navidad, de pasar todos estos momentos juntos y dejarme decorar la casa con vosotros para que quede así de bonita.</p></div>
                     <div class="dialogue"><span class="speaker">👵 ABUELA</span><p>Para nosotros lo más importante de la Navidad es poder pasarla a vuestro lado.</p></div>
                     <div class="dialogue"><span class="speaker">👦 NIÑO</span><p>Gracias, abuela y abuelo, os quiero muchísimo. Y tú, Grinch, ¿qué piensas ahora de la Navidad?</p></div>
                     <div class="dialogue"><span class="speaker">💚 GRINCH</span><p>Bueno, bueno, bueno… la nieve da frío, con los polvorones te puedes atragantar, las luces dan mucha claridad, los regalos no me gustan… pero la verdad es que es bastante bonita la Navidad. Así que me quedo con vosotros. Os quiero.</p></div>
-                    <p class="song">🎵 Villancico final: <a href="https://www.youtube.com/results?search_query=Feliz+Navidad+villancico" target="_blank" rel="noopener noreferrer">«Feliz Navidad»</a>.</p>
+                    <p class="song">🎵 Villancico final para bailar: <a href="https://www.youtube.com/results?search_query=Feliz+Navidad+villancico" target="_blank" rel="noopener noreferrer">«Feliz Navidad»</a>. Enlace anterior: <a href="https://www.youtube.com/watch?v=rL8mjg3bScA" target="_blank" rel="noopener noreferrer">«Mi burrito sabanero»</a>.</p>
                     <audio class="music-player" controls preload="metadata" aria-label="Feliz Navidad - canción final para bailar">
-                        <source src="musica/Feliz_Navidad.%20Intro%20y%20Fin.mpeg" type="audio/mpeg">
+                        <source src="musica/01_Feliz_Navidad_Intro_y_Final.mp3" type="audio/mpeg">
                         Tu navegador no puede reproducir este archivo de música.
                     </audio>
+                    <a class="action music-download" href="musica/01_Feliz_Navidad_Intro_y_Final.mp3" download aria-label="Descargar Feliz Navidad para la introducción y el final">📥 Descargar canción</a>
                 </section>
             </div>
 
