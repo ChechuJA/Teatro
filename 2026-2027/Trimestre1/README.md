@@ -6,7 +6,29 @@ Una niña ayuda a su abuela a preparar la casa para las fiestas y conoce a los p
 
 - **Personajes con diálogo:** 18
 - **Mensaje:** amor, paz, unión y tiempo compartido en familia.
-- **Reparto de participantes:** pendiente de asignar.
+
+## 🎭 Reparto
+
+| # | Participante | Personaje |
+|---|---|---|
+| 1 | Rubén | Niño |
+| 2 | Manuela | Niña |
+| 3 | Martín | Abuelo |
+| 4 | Virginia | Abuela |
+| 5 | Estefanía | Árbol |
+| 6 | Anita | Estrella |
+| 7 | Cristina | Regalo |
+| 8 | Chechu | Elfo |
+| 9 | Aitana | Grinch |
+| 10 | Vero | Luces |
+| 11 | Carolina | Mantecado |
+| 12 | Helena | Muñeco de nieve |
+| 13 | Esmeralda | Bastón de caramelo |
+| 14 | Hanae | Galleta |
+| 15 | Ester | Uvas |
+| 16 | Rosa | Virgen María |
+| 17 | Sonia | San José |
+| 18 | Iván | Rey Mago |
 
 ## 🎭 Guion de 18 personajes
 
