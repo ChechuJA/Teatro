@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Lee en línea la versión de 15 personajes de Navidad en el antiguo Oeste y descarga los guiones en PDF de 15 o 19 personajes.">
-    <title>Navidad en el antiguo Oeste | Nova-tro-s</title>
+    <meta name="description" content="Lee en línea la versión de 15 personajes de Una fiesta en el antiguo Oeste y descarga los guiones en PDF de 15 o 19 personajes.">
+    <title>Una fiesta en el antiguo Oeste | Nova-tro-s</title>
     <link rel="stylesheet" href="../../styles.css">
     <style>
         body { background: #e8efe9; color: #26332c; }
@@ -53,6 +53,15 @@
             .quick-nav a { flex: 1 1 42%; text-align: center; }
             .pdf-viewer iframe { height: 65vh; }
         }
+        @media print {
+            body { background: #fff; }
+            header, .back-link, .actions, .summary, .quick-nav, #ensayos, [aria-labelledby="materials-title"], .pdf-viewer, footer { display: none !important; }
+            .reading-shell, .reading-shell main { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+            .hero { margin: 0 0 1rem; padding: 0; color: #26332c; background: #fff; }
+            .hero h2, .hero p { color: #26332c; }
+            .scene { break-inside: auto; }
+            .dialogue, .direction, .dance { break-inside: avoid; }
+        }
     </style>
 </head>
 <body>
@@ -69,15 +78,15 @@
             <a class="back-link" href="../../index.html">← Volver a todas las obras</a>
 
             <section class="hero" aria-labelledby="play-title">
-                <p class="eyebrow">🎄 Segundo trimestre · 2026-2027</p>
-                <h2 id="play-title">Navidad en el antiguo Oeste</h2>
+                <p class="eyebrow">🎭 Segundo trimestre · 2026-2027</p>
+                <h2 id="play-title">Una fiesta en el antiguo Oeste</h2>
                 <p>🎭 Obra infantil · versión web de 15 personajes · 5 escenas · 15-25 minutos</p>
                 <p>📅 Actuación: fecha pendiente de confirmar. Dos pases entre las 9:30 y las 10:30.</p>
                 <p>⏰ Ensayo general: uno o dos días antes; hora por acordar en el grupo.</p>
                 <p>Cuanto más ensayada llevemos la obra, menos tiempo perderemos a primera hora.</p>
                 <div class="actions">
-                    <a class="action" href="Navidad_en_el_antiguo_Oeste_15personajes_v1.pdf" download>📥 PDF · 15 personajes</a>
-                    <a class="action" href="Navidad_en_el_antiguo_Oeste_19personajes_v2.pdf" download>📥 PDF · 19 personajes</a>
+                    <a class="action" href="Una_fiesta_en_el_antiguo_Oeste_15personajes_v1.pdf" download>📥 PDF · 15 personajes</a>
+                    <a class="action" href="Una_fiesta_en_el_antiguo_Oeste_19personajes_v2.pdf" download>📥 PDF · 19 personajes</a>
                     <a class="action secondary" href="index-19personajes.html">📖 Leer la versión de 19 personajes</a>
                     <a class="action secondary" href="#guion">📖 Ir al guion</a>
                 </div>
@@ -102,11 +111,11 @@
                     <li>🌙 Luna, observadora y sensible.</li>
                     <li>🌊 Río, alegre y colaborador.</li>
                     <li>☀️ Sol, expresiva e imaginativa.</li>
-                    <li>⭐ Estrella de Navidad, mágica y cariñosa.</li>
+                    <li>⭐ Estrella de la Amistad, mágica y cariñosa.</li>
                     <li>🔔 Doña Campanilla, encargada del saloon.</li>
                     <li>📬 Tomás el Cartero, mensajero del pueblo.</li>
                     <li>🍪 Abuela Canela, cocinera generosa.</li>
-                    <li>🎁 Duende Cascabel, ayudante navideño nervioso.</li>
+                    <li>🔔 Cascabel, ayudante nervioso de la plaza.</li>
                 </ul>
                 <p><em>El papel de narrador/a puede hacerlo una persona adulta.</em></p>
             </section>
@@ -116,7 +125,7 @@
                 <a href="#escena2">🎶 Escena 2</a>
                 <a href="#escena3">⭐ Escena 3</a>
                 <a href="#escena4">🤝 Escena 4</a>
-                <a href="#escena5">🎄 Escena 5</a>
+                <a href="#escena5">🎉 Escena 5</a>
                 <a href="#ensayos">📝 Ensayos</a>
             </nav>
 
@@ -124,11 +133,11 @@
                 <section class="scene" id="escena1">
                     <h2>🎬 Escena 1. Un pueblo dividido</h2>
                     <p class="scene-note">Duración: 3-4 minutos · Música country de fondo.</p>
-                    <p class="direction">El escenario está vacío. Suena música de guitarra. Entra Doña Campanilla y coloca un cartel de «¡Feliz Navidad!». Entra Abuela Canela con una cesta imaginaria.</p>
+                    <p class="direction">El escenario está vacío. Suena música de guitarra. Entra Doña Campanilla y coloca un cartel de «¡Bienvenidos a la fiesta!». Entra Abuela Canela con una cesta imaginaria.</p>
                     <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>En el lejano Oeste había un pueblo llamado Estrella Nevada. Allí vivían vaqueros y miembros de una comunidad indígena. Todos eran diferentes, pero tenían algo en común: ¡les encantaba celebrar! Bueno… casi siempre. Porque cuando llegaba la hora de ponerse de acuerdo, ¡comenzaban los problemas!</p></div>
-                    <div class="dialogue"><span class="speaker">🔔 DOÑA CAMPANILLA</span><p>¡Ya llega la Navidad! ¡Voy a decorar mi saloon!</p></div>
+                    <div class="dialogue"><span class="speaker">🔔 DOÑA CAMPANILLA</span><p>¡Se acerca el día de la fiesta! ¡Voy a decorar mi saloon!</p></div>
                     <div class="dialogue"><span class="speaker">🍪 ABUELA CANELA</span><p>Y yo prepararé unas galletas para compartir.</p></div>
-                    <div class="dialogue"><span class="speaker">🔔 DOÑA CAMPANILLA</span><p>¡Que sean muchas! En Navidad siempre viene alguien con hambre.</p></div>
+                    <div class="dialogue"><span class="speaker">🔔 DOÑA CAMPANILLA</span><p>¡Que sean muchas! En las fiestas siempre viene alguien con hambre.</p></div>
                     <p class="direction">Entra Pepe Tranquilo caminando en dirección contraria.</p>
                     <div class="dialogue"><span class="speaker">🤠 PEPE TRANQUILO</span><p>¡Buenos días! ¿Dónde está la estación de tren?</p></div>
                     <div class="dialogue"><span class="speaker">🔔 DOÑA CAMPANILLA</span><p>¡Pepe, esto es un saloon!</p></div>
@@ -172,7 +181,7 @@
                     <div class="audience">🌙 MIEMBROS DE LA COMUNIDAD INDÍGENA: ¡Amistad!</div>
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Oeste… con patatas!</p></div>
                     <p class="direction">Todos se ríen. Los dos grupos se quedan mirándose.</p>
-                    <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>Pero la Navidad estaba cada vez más cerca… y aún no habían decidido cómo celebrarla.</p></div>
+                    <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>El día de la fiesta estaba cada vez más cerca… y aún no habían decidido cómo organizarla.</p></div>
                 </section>
 
                 <section class="scene" id="escena2">
@@ -209,9 +218,9 @@
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Yo inventaré uno con las orejas!</p></div>
                     <p class="direction">Mueve las manos junto a la cabeza como si tuviera orejas de caballo.</p>
                     <div class="dialogue"><span class="speaker">🌙 LUNA</span><p>Caballo Loco, ¡no tienes orejas de caballo!</p></div>
-                    <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Pues las he alquilado para Navidad!</p></div>
+                    <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Pues las he alquilado para la fiesta!</p></div>
                     <div class="dialogue"><span class="speaker">🌤️ JEFE NUBE SERENA</span><p>Vamos a probar los movimientos despacio.</p></div>
-                    <div class="dance"><h3>🔥 Danza escénica · 40 segundos</h3><p>Los cinco forman un círculo amplio; dan cuatro pasos lentos en un sentido, se detienen y levantan los brazos; dan cuatro pasos en sentido contrario; Río marca cuatro palmas lentas; todos terminan mirando al centro y después al público.</p></div>
+                    <div class="dance"><h3>🌟 Danza escénica · 40 segundos</h3><p>Los cinco forman un círculo amplio; dan cuatro pasos lentos en un sentido, se detienen y levantan los brazos; dan cuatro pasos en sentido contrario; Río marca cuatro palmas lentas; todos terminan mirando al centro y después al público.</p></div>
                     <div class="dialogue"><span class="speaker">☀️ SOL</span><p>¡Qué bonito queda cuando nos movemos juntos!</p></div>
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Ahora voy a bailar como una gallina!</p></div>
                     <p class="direction">Caballo Loco mueve los codos y da pequeños pasos.</p>
@@ -219,13 +228,13 @@
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Es una gallina del Oeste!</p></div>
                     <div class="dialogue"><span class="speaker">🌤️ JEFE NUBE SERENA</span><p>Lo importante es que disfrutemos juntos de nuestra celebración.</p></div>
                     <div class="dialogue"><span class="speaker">🌙 LUNA</span><p>¡Y que nadie se quede fuera!</p></div>
-                    <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>Los dos grupos ensayaban por separado. Cada uno estaba contento con su fiesta… hasta que llegó el momento de decidir dónde celebrar la Navidad.</p></div>
+                    <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>Los dos grupos ensayaban por separado. Cada uno estaba contento con su fiesta… hasta que llegó el momento de decidir cómo compartir la plaza para la fiesta.</p></div>
                 </section>
 
                 <section class="scene" id="escena3">
                     <h2>⭐ Escena 3. ¡El gran enfrentamiento!</h2>
                     <p class="scene-note">Duración: 3-4 minutos · Música cómica de suspense, breve y suave.</p>
-                    <p class="direction">Los vaqueros entran por la izquierda con adornos navideños. La comunidad indígena entra por la derecha con sus telas de colores. Ambos se detienen al ver que quieren utilizar el mismo espacio.</p>
+                    <p class="direction">Los vaqueros entran por la izquierda con adornos de colores. La comunidad indígena entra por la derecha con sus telas de colores. Ambos se detienen al ver que quieren utilizar el mismo espacio.</p>
                     <div class="dialogue"><span class="speaker">🤠 ROSA ESPUELAS</span><p>¡Nosotros hemos llegado primero!</p></div>
                     <div class="dialogue"><span class="speaker">🌤️ JEFE NUBE SERENA</span><p>Nosotros también necesitamos la plaza para reunirnos.</p></div>
                     <div class="dialogue"><span class="speaker">👢 BILLY BOTAS</span><p>¡Pues hacemos una carrera!</p></div>
@@ -252,7 +261,7 @@
                     <div class="dialogue"><span class="speaker">🤠 PEPE TRANQUILO</span><p>¡Para compartirlas, claro!</p></div>
                     <p class="direction">Se miran unos a otros. Breve silencio.</p>
                     <div class="dialogue"><span class="speaker">🌤️ JEFE NUBE SERENA</span><p>No queremos que nadie nos quite nuestro hogar.</p></div>
-                    <div class="dialogue"><span class="speaker">🤠 ROSA ESPUELAS</span><p>Y nosotros queremos celebrar nuestra Navidad.</p></div>
+                    <div class="dialogue"><span class="speaker">🤠 ROSA ESPUELAS</span><p>Y nosotros también queremos celebrar nuestra fiesta.</p></div>
                     <div class="dialogue"><span class="speaker">🌙 LUNA</span><p>Pero no hace falta que uno gane para que el otro pueda disfrutar.</p></div>
                     <div class="dialogue"><span class="speaker">⭐ SHERIFF BIGOTES</span><p>¡Vaya! ¡Eso tiene mucho sentido!</p></div>
                     <div class="dialogue"><span class="speaker">👢 BILLY BOTAS</span><p>Entonces… ¿ya no hay concurso de botones?</p></div>
@@ -263,35 +272,35 @@
                     <p class="direction">Se deja que los niños respondan. Caballo Loco finge encontrarlo detrás de su oreja.</p>
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Aquí está! ¡Se había escondido en mi establo!</p></div>
                     <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>Todos empezaban a comprender que discutir no les estaba ayudando. Pero entonces ocurrió algo inesperado.</p></div>
-                    <p class="direction">Se escucha una campanilla. Las luces del árbol se apagan o el árbol aparece sin su estrella.</p>
-                    <div class="dialogue"><span class="speaker">🔔 DOÑA CAMPANILLA</span><p>¡Oh, no! ¡La estrella de Navidad ha desaparecido!</p></div>
-                    <p class="direction">Entra Duende Cascabel corriendo.</p>
-                    <div class="dialogue"><span class="speaker">🎁 DUENDE CASCABEL</span><p>¡Tengo una noticia terrible!</p></div>
+                    <p class="direction">Se escucha una campanilla. La estrella decorativa de la plaza aparece caída en el suelo.</p>
+                    <div class="dialogue"><span class="speaker">🔔 DOÑA CAMPANILLA</span><p>¡Oh, no! ¡La estrella que decoraba la plaza se ha caído!</p></div>
+                    <p class="direction">Entra Cascabel corriendo.</p>
+                    <div class="dialogue"><span class="speaker">🔔 CASCABEL</span><p>¡Tengo una noticia terrible!</p></div>
                     <div class="audience">TODOS: ¿Qué ha pasado?</div>
-                    <div class="dialogue"><span class="speaker">🎁 DUENDE CASCABEL</span><p>¡La estrella se ha caído de la caja y no puedo colocarla yo solo!</p></div>
+                    <div class="dialogue"><span class="speaker">🔔 CASCABEL</span><p>¡La estrella es demasiado grande para mí! ¡Necesito muchas manos para colocarla!</p></div>
                     <div class="dialogue"><span class="speaker">⭐ SHERIFF BIGOTES</span><p>¿Y dónde está?</p></div>
-                    <div class="dialogue"><span class="speaker">🎁 DUENDE CASCABEL</span><p>¡Está aquí, pero es demasiado grande para mí! ¡Necesito muchas manos!</p></div>
+                    <div class="dialogue"><span class="speaker">🔔 CASCABEL</span><p>¡Está aquí, pero es demasiado grande para mí! ¡Necesito muchas manos!</p></div>
                     <p class="direction">Señala una estrella de cartón situada a un lado del escenario.</p>
                     <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>Y, por primera vez aquel día, todos miraron el problema en vez de mirarse como rivales.</p></div>
                 </section>
 
                 <section class="scene" id="escena4">
-                    <h2>🤝 Escena 4. El verdadero regalo de la Navidad</h2>
-                    <p class="scene-note">Duración: 3 minutos · Música navideña suave.</p>
-                    <p class="direction">Entra Tomás el Cartero con un paquete. Detrás aparece la Estrella de Navidad, llevando una estrella dorada grande.</p>
+                    <h2>🤝 Escena 4. El valor de compartir</h2>
+                    <p class="scene-note">Duración: 3 minutos · Música tranquila.</p>
+                    <p class="direction">Entra Tomás el Cartero con un paquete. Detrás aparece la Estrella de la Amistad para transmitirles un mensaje.</p>
                     <div class="dialogue"><span class="speaker">📬 TOMÁS EL CARTERO</span><p>¡Correo urgente para el pueblo de Estrella Nevada!</p></div>
                     <div class="dialogue"><span class="speaker">🤠 PEPE TRANQUILO</span><p>¿Es una carta para mí?</p></div>
                     <div class="dialogue"><span class="speaker">📬 TOMÁS EL CARTERO</span><p>No, Pepe. Es para todos.</p></div>
                     <div class="dialogue"><span class="speaker">🤠 PEPE TRANQUILO</span><p>¡Menos mal! Ya estaba buscando mis gafas para leerla.</p></div>
-                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE NAVIDAD</span><p>Hola, amigos. Traigo un mensaje muy especial.</p></div>
+                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE LA AMISTAD</span><p>Hola, amigos. Traigo un mensaje muy especial.</p></div>
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¿Es un mensaje de caballos?</p></div>
-                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE NAVIDAD</span><p>No exactamente.</p></div>
+                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE LA AMISTAD</span><p>No exactamente.</p></div>
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Qué pena! Yo ya estaba practicando el relincho.</p></div>
-                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE NAVIDAD</span><p>La Navidad no es una competición. No gana quien tiene más adornos, quien baila más rápido o quien habla más alto.</p></div>
+                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE LA AMISTAD</span><p>Una fiesta no es una competición. No gana quien tiene más adornos, quien baila más rápido o quien habla más alto.</p></div>
                     <div class="dialogue"><span class="speaker">🤠 ROSA ESPUELAS</span><p>¿Entonces no tenemos que ganar?</p></div>
-                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE NAVIDAD</span><p>No. Podéis conservar vuestras costumbres, vuestros bailes y vuestras canciones.</p></div>
+                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE LA AMISTAD</span><p>No. Podéis conservar vuestras costumbres, vuestros bailes y vuestras canciones.</p></div>
                     <div class="dialogue"><span class="speaker">🌤️ JEFE NUBE SERENA</span><p>¿Y podemos compartir la plaza sin renunciar a nuestra identidad?</p></div>
-                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE NAVIDAD</span><p>¡Claro que sí! Respetar a los demás no significa tener que ser todos iguales.</p></div>
+                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE LA AMISTAD</span><p>¡Claro que sí! Respetar a los demás no significa tener que ser todos iguales.</p></div>
                     <div class="dialogue"><span class="speaker">🌙 LUNA</span><p>¡Podemos aprender unos de otros!</p></div>
                     <div class="dialogue"><span class="speaker">🌊 RÍO</span><p>¡Podemos compartir nuestros ritmos!</p></div>
                     <div class="dialogue"><span class="speaker">🎶 LOLA COUNTRY</span><p>¡Y podemos enseñar nuestros pasos de baile!</p></div>
@@ -300,7 +309,7 @@
                     <div class="dialogue"><span class="speaker">👢 BILLY BOTAS</span><p>¿Y cuál es?</p></div>
                     <div class="dialogue"><span class="speaker">⭐ SHERIFF BIGOTES</span><p>¡Que nadie tiene que ser el mejor para formar parte de la fiesta!</p></div>
                     <div class="dialogue"><span class="speaker">👢 BILLY BOTAS</span><p>¡Esa norma me viene fenomenal!</p></div>
-                    <div class="dialogue"><span class="speaker">🎁 DUENDE CASCABEL</span><p>Pero todavía tenemos un problema. ¡Hay que colocar la estrella!</p></div>
+                    <div class="dialogue"><span class="speaker">🔔 CASCABEL</span><p>Pero todavía tenemos un problema. ¡Hay que colocar la estrella!</p></div>
                     <div class="dialogue"><span class="speaker">🔔 DOÑA CAMPANILLA</span><p>Yo sujetaré un lado.</p></div>
                     <div class="dialogue"><span class="speaker">🍪 ABUELA CANELA</span><p>Yo ayudaré desde el otro.</p></div>
                     <div class="dialogue"><span class="speaker">🤠 ROSA ESPUELAS</span><p>Yo puedo acercar la estrella.</p></div>
@@ -309,8 +318,8 @@
                     <p class="direction">Caballo Loco extiende los brazos y sopla exageradamente.</p>
                     <div class="dialogue"><span class="speaker">🌙 LUNA</span><p>¡El viento no se puede sujetar!</p></div>
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Pues lo intentaré con mucho cariño!</p></div>
-                    <p class="direction">Un adulto o dos niños colocan la estrella desde el suelo. Se encienden las luces LED.</p>
-                    <div class="audience">TODOS: ¡Feliz Navidad!</div>
+                    <p class="direction">Dos participantes colocan la estrella desde el suelo. Se encienden las luces LED.</p>
+                    <div class="audience">TODOS: ¡Que empiece la fiesta!</div>
                     <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>La estrella volvió a brillar porque muchas manos habían trabajado juntas. Y todos comprendieron que, cuando colaboramos, los problemas parecen más pequeños.</p></div>
                     <div class="dialogue"><span class="speaker">🍪 ABUELA CANELA</span><p>¡Y ahora sí! ¡Ha llegado el momento de compartir!</p></div>
                     <div class="dialogue"><span class="speaker">🤠 PEPE TRANQUILO</span><p>¿Compartir galletas?</p></div>
@@ -321,10 +330,10 @@
                 </section>
 
                 <section class="scene" id="escena5">
-                    <h2>🎄 Escena 5. La paz alrededor del fuego</h2>
+                    <h2>🎉 Escena 5. La fiesta en la plaza</h2>
                     <p class="scene-note">Duración: 5-6 minutos · Música alegre y celebración final.</p>
-                    <p class="direction">El escenario se ilumina con tonos cálidos. En el centro hay un fuego ficticio de telas rojas, naranjas y amarillas, iluminado con luces LED a pilas. Los dos grupos forman semicírculos separados.</p>
-                    <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>Llegó la noche de Navidad. Los vaqueros conservaron su baile country y la comunidad indígena mantuvo su propia forma de celebrar. Pero aquella vez decidieron compartir la plaza, escucharse y aprender unos de otros.</p></div>
+                    <p class="direction">El escenario se ilumina con tonos cálidos. En el centro destaca una gran estrella decorativa de cartón, adornada con telas de colores y luces LED a pilas. Los dos grupos forman semicírculos separados.</p>
+                    <div class="dialogue"><span class="speaker">📖 NARRADOR/A</span><p>Llegó el día de la fiesta. Los vaqueros conservaron su baile country y la comunidad indígena mantuvo su propia forma de celebrar. Pero aquella vez decidieron compartir la plaza, escucharse y aprender unos de otros.</p></div>
                     <div class="dialogue"><span class="speaker">🌤️ JEFE NUBE SERENA</span><p>Nuestra comunidad quiere compartir con vosotros nuestra danza escénica.</p></div>
                     <div class="dialogue"><span class="speaker">🤠 ROSA ESPUELAS</span><p>¡Y nosotros queremos enseñaros nuestro baile country!</p></div>
                     <div class="dialogue"><span class="speaker">🎶 LOLA COUNTRY</span><p>¡Todos preparados! ¡Vamos a aprender juntos!</p></div>
@@ -340,7 +349,7 @@
                         <div class="dialogue"><span class="speaker">🤠 ROSA ESPUELAS</span><p>¡Y un giro despacito!</p></div>
                         <p class="direction">Los vaqueros hacen un giro lento y saludan al público.</p>
                         <div class="dialogue"><span class="speaker">🎶 LOLA COUNTRY</span><p>¡Ahora os toca a vosotros! ¿Queréis bailar con nosotros?</p></div>
-                        <p>Luna, Río, Sol, el jefe y Caballo Loco repiten los pasos. Después se incorporan sheriff, Doña Campanilla, Abuela Canela, Tomás, el duende y la Estrella de Navidad.</p>
+                        <p>Luna, Río, Sol, el jefe y Caballo Loco repiten los pasos. Después se incorporan sheriff, Doña Campanilla, Abuela Canela, Tomás, Cascabel y la Estrella de la Amistad.</p>
                         <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Dos pasos a la derecha!</p></div>
                         <p class="direction">Camina de lado.</p>
                         <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Dos pasos a la izquierda!</p></div>
@@ -368,16 +377,16 @@
                         <div class="dialogue"><span class="speaker">🌙 LUNA</span><p>Y a nosotros nos gusta aprender el vuestro.</p></div>
                     </div>
                     <div class="dance"><h3>🎉 Baile 3. Coreografía final conjunta</h3>
-                        <p><strong>Música:</strong> «Mi burrito sabanero» en versión infantil u otro villancico conocido por el colegio. Duración aproximada: 1 minuto y medio.</p>
+                        <p><strong>Música:</strong> Una canción alegre conocida por el colegio o música instrumental de celebración. Duración aproximada: 1 minuto y medio.</p>
                         <ul>
-                            <li>Los quince personajes forman un círculo grande alrededor del fuego ficticio, dejando suficiente espacio y mirando al público.</li>
-                            <li>Todos dan dos pasos a la derecha y dos a la izquierda. Repiten cuatro palmas y dos pisadas suaves. Los más pequeños pueden quedarse en su sitio y mover las manos.</li>
-                            <li>Los niños con telas de colores las levantan lentamente. Los demás abren los brazos y balancean el cuerpo. Nadie se acerca demasiado al fuego decorativo.</li>
-                            <li>Todos levantan los brazos, se giran hacia el público y terminan en una media luna. La Estrella de Navidad queda en el centro y Caballo Loco se coloca en primera fila.</li>
+                            <li>Los quince personajes forman un círculo grande alrededor de la estrella decorativa, dejando suficiente espacio y mirando al público.</li>
+                            <li>Todos dan dos pasos a la derecha y dos a la izquierda. Repiten cuatro palmas y dos pisadas suaves. Quien lo prefiera puede quedarse en su sitio y mover las manos.</li>
+                            <li>Quienes llevan telas de colores las levantan lentamente. Los demás abren los brazos y balancean el cuerpo sin acercarse demasiado a la estrella decorativa.</li>
+                            <li>Todos levantan los brazos, se giran hacia el público y terminan en una media luna. La Estrella de la Amistad queda en el centro y Caballo Loco se coloca en primera fila.</li>
                         </ul>
                     </div>
                     <h3>🕊️ Diálogo de reconciliación</h3>
-                    <p class="direction">La música baja de volumen. Los niños permanecen en la media luna.</p>
+                    <p class="direction">La música baja de volumen. El grupo permanece en la media luna.</p>
                     <div class="dialogue"><span class="speaker">⭐ SHERIFF BIGOTES</span><p>¡Atención, habitantes de Estrella Nevada! ¡Tengo una nueva norma!</p></div>
                     <div class="dialogue"><span class="speaker">👢 BILLY BOTAS</span><p>¿Otra vez los botones?</p></div>
                     <div class="dialogue"><span class="speaker">⭐ SHERIFF BIGOTES</span><p>¡No! ¡Esta vez es una norma de verdad!</p></div>
@@ -391,11 +400,11 @@
                     <div class="dialogue"><span class="speaker">📬 TOMÁS EL CARTERO</span><p>¡Tengo otra carta!</p></div>
                     <div class="audience">TODOS: ¿Otra carta?</div>
                     <div class="dialogue"><span class="speaker">📬 TOMÁS EL CARTERO</span><p>¡Sí! ¡Una carta que dice que la amistad no necesita sello!</p></div>
-                    <div class="dialogue"><span class="speaker">🎁 DUENDE CASCABEL</span><p>¡Ni sobre!</p></div>
+                    <div class="dialogue"><span class="speaker">🔔 CASCABEL</span><p>¡Ni sobre!</p></div>
                     <div class="dialogue"><span class="speaker">🍪 ABUELA CANELA</span><p>¡Ni siquiera necesita envoltorio!</p></div>
                     <div class="dialogue"><span class="speaker">🤠 PEPE TRANQUILO</span><p>¡Pero las galletas sí necesitan envoltorio si las guardamos para mañana!</p></div>
                     <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Yo necesito un establo para guardar mi alegría!</p></div>
-                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE NAVIDAD</span><p>La Navidad es más bonita cuando compartimos, respetamos y escuchamos a los demás.</p></div>
+                    <div class="dialogue"><span class="speaker">⭐ ESTRELLA DE LA AMISTAD</span><p>La fiesta es más bonita cuando compartimos, respetamos y escuchamos a los demás.</p></div>
                     <div class="dialogue"><span class="speaker">🌤️ JEFE NUBE SERENA</span><p>Que cada persona pueda celebrar sin dejar de ser quien es.</p></div>
                     <div class="dialogue"><span class="speaker">🤠 ROSA ESPUELAS</span><p>¡Y que nadie se quede sin bailar!</p></div>
                     <div class="dialogue"><span class="speaker">🎶 LOLA COUNTRY</span><p>¡Ni sin cantar!</p></div>
@@ -404,10 +413,10 @@
                     <p class="direction">Todos ríen. Suena un breve fragmento musical.</p>
                     <h3>💫 Frase final coral</h3>
                     <p class="direction">Todos dan un paso hacia delante, levantan las manos y dicen juntos, despacio y con alegría:</p>
-                    <p class="closing-line">¡Que brille la estrella, que suene la canción, que haya sitio para todos en nuestro corazón!<br>¡En el Oeste y en cualquier lugar, siendo diferentes, podemos celebrar!<br>¡Compartiendo y respetando, la Navidad nos va acercando!</p>
+                    <p class="closing-line">¡Que brille la estrella, que suene la canción, que haya sitio para todos en nuestro corazón!<br>¡En el Oeste y en cualquier lugar, siendo diferentes, podemos celebrar!<br>¡Compartiendo y respetando, la amistad nos va acercando!</p>
                     <p class="direction">Todos se cogen de las manos si les resulta cómodo, o unen las manos hacia el centro sin tocarse. Después saludan al público. Caballo Loco hace una reverencia exagerada y simula perder el equilibrio sin llegar a caerse.</p>
-                    <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Feliz Navidad! ¡Y felices galopes para todos!</p></div>
-                    <div class="audience">TODOS: ¡FELIZ NAVIDAD!</div>
+                    <div class="dialogue"><span class="speaker">🐴 CABALLO LOCO</span><p>¡Que empiece la fiesta! ¡Y felices galopes para todos!</p></div>
+                    <div class="audience">TODOS: ¡VIVA LA AMISTAD!</div>
                 </section>
             </div>
 
@@ -420,7 +429,7 @@
                     <li>Cuarto ensayo: unir diálogos, música y movimientos.</li>
                     <li>Ensayo general: representar la obra completa con vestuario y decorado, sin detenerse por pequeños errores.</li>
                 </ol>
-                <p>Para niños de 3 y 4 años, conviene que los bailes se basen en movimientos repetitivos y que un adulto marque el ritmo. Los de 5 y 6 años pueden ayudar a recordar los pasos y orientar las entradas. Si algún niño tiene dificultades para recordar el texto, un adulto puede darle la primera palabra desde un lateral del escenario.</p>
+                <p>Para que los bailes sean fáciles de seguir, conviene basarlos en movimientos repetitivos y que una persona marque el ritmo y oriente las entradas. Si alguien tiene dificultades para recordar el texto, otra persona puede darle la primera palabra desde un lateral.</p>
                 <p><strong>Consejo:</strong> la obra no depende de que todos memoricen perfectamente el texto. Los gestos, las canciones, las pausas cómicas y la participación del público ayudarán a que la representación funcione incluso si alguien se equivoca.</p>
             </section>
 
@@ -430,20 +439,20 @@
                     <li>Plaza de Estrella Nevada; saloon de cartón, cartel del pueblo, cactus y fardos decorativos de papel.</li>
                     <li>Sombreros, chalecos, pañuelos y estrellas de cartulina para los vaqueros.</li>
                     <li>Camisas lisas, chalecos de tela y colores tierra para la comunidad indígena, sin accesorios ceremoniales.</li>
-                    <li>Telas rojas, naranjas y amarillas, papel de seda y luces LED a pilas para el fuego ficticio; estrella dorada grande, caja de regalo y cascabeles.</li>
+                    <li>Estrella grande de cartón, telas de colores, luces LED a pilas y cascabeles.</li>
                     <li>Marcas discretas en el suelo para orientar las posiciones.</li>
                 </ul>
                 <p><strong>Seguridad:</strong> no se utilizará fuego real, pirotecnia, armas ni objetos que puedan provocar tropiezos. La estrella se colocará desde el suelo o con ayuda de un adulto; nadie se subirá a estructuras.</p>
-                <p><strong>Música sugerida:</strong> guitarra country instrumental para las escenas 1 y 2; música cómica suave en la escena 3; campanillas y melodía tranquila en la escena 4; percusión suave con palmas y un villancico alegre para el final, como «Mi burrito sabanero» o una canción conocida por el colegio.</p>
+                <p><strong>Música sugerida:</strong> guitarra country instrumental para las escenas 1 y 2; música cómica suave en la escena 3; campanillas y melodía tranquila en la escena 4; percusión suave con palmas y una canción alegre conocida por el colegio o música instrumental para el final.</p>
             </section>
 
             <details class="notes pdf-viewer">
                 <summary>👀 Abrir el PDF · versión de 15 personajes</summary>
-                <iframe src="Navidad_en_el_antiguo_Oeste_15personajes_v1.pdf#toolbar=1" title="PDF de Navidad en el antiguo Oeste, versión de 15 personajes"></iframe>
+                <iframe src="Una_fiesta_en_el_antiguo_Oeste_15personajes_v1.pdf#toolbar=1" title="PDF de Una fiesta en el antiguo Oeste, versión de 15 personajes"></iframe>
             </details>
             <p class="actions">
-                <a class="action" href="Navidad_en_el_antiguo_Oeste_15personajes_v1.pdf" download>📥 Descargar PDF · 15 personajes</a>
-                <a class="action" href="Navidad_en_el_antiguo_Oeste_19personajes_v2.pdf" download>📥 Descargar PDF · 19 personajes</a>
+                <a class="action" href="Una_fiesta_en_el_antiguo_Oeste_15personajes_v1.pdf" download>📥 Descargar PDF · 15 personajes</a>
+                <a class="action" href="Una_fiesta_en_el_antiguo_Oeste_19personajes_v2.pdf" download>📥 Descargar PDF · 19 personajes</a>
             </p>
         </main>
     </div>

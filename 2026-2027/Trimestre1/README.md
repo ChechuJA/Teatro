@@ -40,6 +40,11 @@ Una niña ayuda a su abuela a preparar la casa para las fiestas y conoce a los p
 - 📖 [Leer el guion completo en la web](index-18personajes.html)
 - 📥 [Descargar el documento Word](Lo_mas_importante_de_la_Navidad_guion_definitivo.docx)
 
+## 📝 Apuntes para próximas actuaciones
+
+- Ajustar mejor los tiempos: a las 9:40 todavía no había empezado la actuación y el Bastón de caramelo y las Luces tuvieron que marcharse.
+- Contar con el tiempo que lleva colocar a los niños entre pases: la segunda función no empezó hasta las 10:10. Conviene planificar mejor las transiciones para que no se retrase.
+
 ---
 
 **Nova-tro-s** - *Hacemos lo que podemos*
