@@ -12,6 +12,13 @@ Obra infantil ambientada en el pueblo de Estrella Nevada. Disponible en dos vers
 - 📥 [Descargar el guion en PDF · 19 personajes](Una_fiesta_en_el_antiguo_Oeste_19personajes_v2.pdf)
 - 📝 [Consultar el prompt de creación](prompt.md)
 
+## 🎄 Alternativa navideña
+
+- 📖 [Leer la versión navideña · 15 personajes](Navidad_en_el_antiguo_Oeste_15personajes_alternativa.html)
+- 📖 [Leer la versión navideña · 19 personajes](Navidad_en_el_antiguo_Oeste_19personajes_alternativa.html)
+- 📥 [Descargar el PDF navideño · 15 personajes](Navidad_en_el_antiguo_Oeste_15personajes_v1.pdf)
+- 📥 [Descargar el PDF navideño · 19 personajes](Navidad_en_el_antiguo_Oeste_19personajes_v2.pdf)
+
 ---
 
 **Nova-tro-s** - *Hacemos lo que podemos*

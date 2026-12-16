@@ -8,6 +8,8 @@ Este directorio contiene las obras y materiales de Nova-tro-s para el curso esco
 - **Teatro 2**: [Una fiesta en el antiguo Oeste · 15 personajes](Trimestre2/index.html) · [Lectura web · 19 personajes](Trimestre2/index-19personajes.html) · [PDF · 15 personajes](Trimestre2/Una_fiesta_en_el_antiguo_Oeste_15personajes_v1.pdf) · [PDF · 19 personajes](Trimestre2/Una_fiesta_en_el_antiguo_Oeste_19personajes_v2.pdf)
 - **Teatro 3**: Pendiente
 
+Alternativa navideña para el Teatro 2: [15 personajes](Trimestre2/Navidad_en_el_antiguo_Oeste_15personajes_alternativa.html) · [19 personajes](Trimestre2/Navidad_en_el_antiguo_Oeste_19personajes_alternativa.html).
+
 La información del reparto y los materiales adicionales se publicarán cuando estén disponibles.
 
 ---
