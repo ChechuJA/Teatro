@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Las estrellas del teatro · Navidad | Nova-tro-s</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 12px;
+            background: radial-gradient(ellipse at top, #28547b, #161936);
+            color: #fff8e6;
+            text-align: center;
+            font: bold 1rem/1.35 system-ui, sans-serif;
+        }
+        nav, main { max-width: 680px; margin: auto; }
+        nav { display: flex; justify-content: space-between; }
+        a { color: inherit; padding: 10px 0; }
+        h1, h2, p { margin: .5rem 0; }
+        h1 { font: bold clamp(1.75rem, 6vw, 2.6rem) Georgia, serif; color: #ffdf86; }
+        h2 { font-size: 1.35rem; }
+        #stars { color: #ffda70; font-size: 2rem; letter-spacing: .2em; }
+        #stars span { color: #8295af; }
+        .lit #stage { box-shadow: 0 0 24px #ffdf86; }
+        button {
+            min-height: 48px;
+            border: 0;
+            border-radius: 16px;
+            background: #ffdf86;
+            color: #392334;
+            font: inherit;
+            padding: 10px 16px;
+            box-shadow: 0 4px #bd7e43;
+            cursor: pointer;
+            touch-action: manipulation;
+        }
+        button:active { transform: translateY(3px); box-shadow: none; }
+        :focus-visible { outline: 3px solid #66ffda; outline-offset: 3px; }
+        #cast, #choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px auto; }
+        #cast button { background: #fff8e6; padding: 6px 2px; font-size: .9rem; }
+        #cast span { display: block; font-size: 2.25rem; }
+        #cast .done { background: #acedd5; box-shadow: 0 4px #489e91; }
+        #stage {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            border: 3px solid #ffdf86;
+            border-radius: 20px;
+            background: radial-gradient(ellipse at bottom, #6cc8cf, #243764 80%);
+        }
+        #stage::before, #stage::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+        }
+        #stage::before {
+            background: repeating-linear-gradient(90deg, #941e41, #d34050 16px, #941e41 32px);
+            clip-path: polygon(0 0, 25% 0, 7% 70%, 12% 100%, 0 100%, 0 0, 100% 0, 100% 100%, 88% 100%, 93% 70%, 75% 0);
+        }
+        #stage::after { top: 85%; background: #e7fcff; border-radius: 50% 50% 0 0; }
+        #scene {
+            position: relative;
+            width: 224px;
+            height: 220px;
+            margin: auto;
+            display: grid;
+            place-items: center;
+            font-size: 6rem;
+        }
+        .tree::before {
+            content: "";
+            width: 184px;
+            height: 178px;
+            background: linear-gradient(#55d998, #006451 87%, #743f27 87%);
+            clip-path: polygon(50% 0, 78% 36%, 66% 36%, 90% 62%, 76% 62%, 100% 87%, 56% 87%, 56% 100%, 44% 100%, 44% 87%, 0 87%, 24% 62%, 10% 62%, 34% 36%, 22% 36%);
+        }
+        #scene span { position: absolute; font-size: 2.4rem; bottom: 8%; left: 4%; }
+        #scene span:nth-child(2) { left: auto; right: 4%; }
+        #scene.tree span:first-child { left: 27%; bottom: 22%; }
+        #scene.tree span:nth-child(2) { right: 29%; bottom: 41%; }
+        #scene span:last-child { top: 0; left: 0; right: 0; bottom: auto; }
+        #hint { min-height: 3.5rem; font-size: 1.25rem; }
+        #target, #choices button { font-size: 2.5rem; vertical-align: middle; }
+        #choices { max-width: 360px; }
+        #back { background: #fff8e6; margin-bottom: 12px; }
+        @media (min-width: 600px) {
+            #cast { grid-template-columns: repeat(6, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="../../index.html">← Nova-tro-s</a>
+        <a href="index-18personajes.html">📖 Leer el guion</a>
+    </nav>
+    <main>
+        <h1>Las estrellas del teatro</h1>
+        <div id="stars" role="img">☆☆☆</div>
+        <section id="menu">
+            <p id="story">¡Se apagaron las estrellas! Ayuda a tres personajes distintos para iluminar el teatro.</p>
+            <h2>Elige tu personaje</h2>
+            <div id="cast"></div>
+        </section>
+        <section id="game" hidden>
+            <h2 id="mission" tabindex="-1"></h2>
+            <div id="stage" aria-hidden="true">
+                <div id="scene"></div>
+            </div>
+            <p id="hint" role="status"><span id="message"></span> <span id="target"></span></p>
+            <div id="choices"></div>
+            <button id="back">← Cambiar de personaje</button>
+        </section>
+    </main>
+    <script>
+        const adventures = [
+            ['🎄', 'Árbol', 'Decora el árbol', ['🔴', '🎀', '⭐']],
+            ['⭐', 'Estrella', 'Ilumina el cielo', ['🌙', '✨', '🌟']],
+            ['⛄', 'Muñeco de nieve', 'Abriga al muñeco', ['🧤', '🧣', '🎩']],
+            ['👦', 'Niño', 'Prepara una merienda', ['🥛', '🍪', '🍎']],
+            ['👧', 'Niña', 'Escribe a los Reyes', ['📝', '✉️', '📮']],
+            ['👴', 'Abuelo', 'Busca los instrumentos', ['🥁', '🎺', '🎸']],
+            ['👵', 'Abuela', 'Pon la mesa', ['🍽️', '🥄', '🕯️']],
+            ['🎁', 'Regalo', 'Envuelve la sorpresa', ['🧸', '📦', '🎀']],
+            ['🧝', 'Elfo', 'Llena el saco de juguetes', ['🚂', '🪁', '🧸']],
+            ['💚', 'Corazón Verde', 'Reparte cariño', ['💛', '💙', '❤️']],
+            ['💡', 'Luces', 'Enciende las luces', ['🔴', '🟢', '🟡']],
+            ['🍰', 'Mantecado', 'Busca los ingredientes', ['🌾', '🧈', '🥜']],
+            ['🍬', 'Bastón de caramelo', 'Reúne los dulces', ['🍭', '🍫', '🍬']],
+            ['🍪', 'Galleta', 'Prepara la masa', ['🥚', '🧈', '🍫']],
+            ['🍇', 'Uvas', 'Prepara las campanadas', ['🍇', '🕛', '🔔']],
+            ['🕊️', 'Virgen María', 'Cuida al bebé', ['🍼', '🧸', '🌙']],
+            ['🧔', 'San José', 'Construye el portal', ['🪵', '🔨', '🏠']],
+            ['👑', 'Rey Baltasar', 'Sigue la estrella', ['🐪', '🎁', '🌟']]
+        ];
+        const menu = document.querySelector('#menu');
+        const cast = document.querySelector('#cast');
+        const game = document.querySelector('#game');
+        const scene = document.querySelector('#scene');
+        const mission = document.querySelector('#mission');
+        const message = document.querySelector('#message');
+        const target = document.querySelector('#target');
+        const choices = document.querySelector('#choices');
+        const back = document.querySelector('#back');
+        const stars = document.querySelector('#stars');
+        const completed = new Set();
+
+        function updateStars() {
+            const count = Math.min(completed.size, 3);
+            const unlit = document.createElement('span');
+            unlit.textContent = '☆'.repeat(3 - count);
+            stars.replaceChildren('★'.repeat(count), unlit);
+            stars.setAttribute('aria-label', `${count} de 3 estrellas`);
+            if (count === 3) {
+                document.body.classList.add('lit');
+                document.querySelector('#story').textContent = '¡Se iluminó el teatro! Lo mejor de la Navidad es estar juntos. ¡Sigue jugando en familia!';
+            }
+        }
+
+        function play([icon, name, task, items], card) {
+            menu.hidden = true;
+            game.hidden = false;
+            mission.textContent = `${icon} ${name} · ${task}`;
+            scene.classList.toggle('tree', icon === '🎄');
+            scene.textContent = icon === '🎄' ? '' : icon;
+            const slots = items.map(() => scene.appendChild(document.createElement('span')));
+            let step = 0;
+            message.textContent = 'Toca el dibujo igual a';
+            target.textContent = items[step];
+            back.textContent = '← Cambiar de personaje';
+            back.onclick = () => {
+                game.hidden = true;
+                menu.hidden = false;
+                card.focus();
+            };
+            choices.replaceChildren();
+            const buttons = items.map(() => choices.appendChild(document.createElement('button')));
+
+            function showChoices() {
+                const options = [...items];
+                for (const button of buttons) {
+                    const index = Math.floor(Math.random() * options.length);
+                    button.textContent = options.splice(index, 1)[0];
+                }
+            }
+
+            for (const button of buttons) {
+                button.onclick = () => {
+                    if (button.textContent !== items[step]) {
+                        message.textContent = '¡Prueba otra vez! Busca';
+                        return;
+                    }
+                    slots[step].textContent = items[step];
+                    step++;
+                    if (step < items.length) {
+                        message.textContent = '¡Bien! Ahora toca';
+                        target.textContent = items[step];
+                        showChoices();
+                        return;
+                    }
+                    choices.replaceChildren();
+                    target.textContent = '';
+                    const previous = completed.size;
+                    completed.add(name);
+                    updateStars();
+                    card.classList.add('done');
+                    card.setAttribute('aria-label', `${name}, aventura completada`);
+                    message.textContent = '¡Bravo! ¡Misión cumplida!';
+                    if (completed.size > previous && completed.size <= 3) {
+                        message.textContent = completed.size === 3
+                            ? '🎉 ¡Teatro iluminado! ¡Juntos brillamos más!'
+                            : '¡Bravo! ¡Has encendido una estrella!';
+                    }
+                    back.textContent = '🎭 Elegir otro personaje';
+                    back.focus();
+                };
+            }
+            showChoices();
+            mission.focus();
+            window.scrollTo(0, 0);
+        }
+
+        updateStars();
+        for (const adventure of adventures) {
+            const [icon, name] = adventure;
+            const card = document.createElement('button');
+            const image = document.createElement('span');
+            image.textContent = icon;
+            card.append(image, name);
+            card.onclick = () => play(adventure, card);
+            cast.append(card);
+        }
+    </script>
+</body>
+</html>

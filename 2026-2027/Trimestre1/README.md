@@ -39,6 +39,7 @@ Una niña ayuda a su abuela a preparar la casa para las fiestas y conoce a los p
 
 - 📖 [Leer el guion completo en la web](index-18personajes.html)
 - 📥 [Descargar el documento Word](Lo_mas_importante_de_la_Navidad_guion_definitivo.docx)
+- 🎮 [Juega en el teatro](juego.html) · Elige un personaje y completa su aventura navideña.
 
 ## 📝 Apuntes para próximas actuaciones
 

@@ -385,6 +385,8 @@ h2 {
     bottom: 24px;
     right: 24px;
     z-index: 9999;
+    /* La zona transparente del widget debe dejar pasar los toques. */
+    pointer-events: none;
     display: flex;
     flex-direction: column;
     align-items: flex-end;
@@ -415,11 +417,12 @@ h2 {
 .apuntabot-panel[aria-hidden="false"] {
     opacity: 1;
     transform: scale(1) translateY(0);
-    pointer-events: all;
+    pointer-events: auto;
 }
 
 /* Botón flotante siempre visible */
 .apuntabot-toggle {
+    pointer-events: auto;
     display: flex;
     align-items: center;
     gap: 0.5rem;
