@@ -16,7 +16,8 @@
             font: bold 1rem/1.35 system-ui, sans-serif;
         }
         nav, main { max-width: 680px; margin: auto; }
-        nav { display: flex; justify-content: space-between; }
+        nav { display: flex; align-items: center; justify-content: space-between; }
+        #sound { width: 48px; padding: 0; font-size: 1.4rem; }
         a { color: inherit; padding: 10px 0; }
         h1, h2, p { margin: .5rem 0; }
         h1 { font: bold clamp(1.75rem, 6vw, 2.6rem) Georgia, serif; color: #ffdf86; }
@@ -94,8 +95,11 @@
 <body>
     <nav>
         <a href="../../index.html">← Nova-tro-s</a>
+        <button id="sound" aria-label="Reproducir Feliz Navidad">🔇</button>
         <a href="index-18personajes.html">📖 Leer el guion</a>
     </nav>
+    <audio id="music" src="musica/01_Feliz_Navidad_Intro_y_Final.mp3" preload="none" loop></audio>
+    <div id="music-error" role="status"></div>
     <main>
         <h1>Las estrellas del teatro</h1>
         <div id="stars" role="img">☆☆☆</div>
@@ -146,6 +150,32 @@
         const back = document.querySelector('#back');
         const stars = document.querySelector('#stars');
         const completed = new Set();
+        const music = document.querySelector('#music');
+        const sound = document.querySelector('#sound');
+        const musicError = document.querySelector('#music-error');
+        music.volume = 0.25;
+
+        function updateSound() {
+            sound.textContent = music.paused ? '🔇' : '🔊';
+            sound.setAttribute('aria-label', music.paused ? 'Reproducir Feliz Navidad' : 'Pausar Feliz Navidad');
+        }
+
+        async function startMusic() {
+            cast.removeEventListener('click', startMusic);
+            musicError.textContent = '';
+            try {
+                if (music.error) music.load();
+                await music.play();
+            } catch (error) {
+                if (error.name !== 'AbortError') {
+                    musicError.textContent = 'No se pudo reproducir la música. Toca 🔇 para volver a intentarlo.';
+                }
+            }
+        }
+
+        music.onplay = music.onpause = updateSound;
+        sound.onclick = () => music.paused ? startMusic() : music.pause();
+        cast.addEventListener('click', startMusic);
 
         function updateStars() {
             const count = Math.min(completed.size, 3);
